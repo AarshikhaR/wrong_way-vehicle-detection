@@ -1,0 +1,2 @@
+# If you choose to use Git LFS, this will tell Git to store the weights in LFS
+server/wrongwayvehicle/yolov3.weights filter=lfs diff=lfs merge=lfs -text

@@ -1,0 +1,12 @@
+# Ignore model weight files
+server/wrongwayvehicle/*.weights
+*.weights
+
+# Optional: ignore virtual envs and other local artifacts
+env/
+server/wrongwayvehicle/env/
+.venv/
+__pycache__/
+*.pyc
+dist/
+build/
