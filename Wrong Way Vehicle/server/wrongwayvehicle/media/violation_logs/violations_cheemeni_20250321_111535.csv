@@ -1,0 +1,2 @@
+timestamp,track_id,vehicle_type,violation_type,position_x,position_y,direction,frame
+2025-03-21 11:16:46,9,car,OFF_PATH,503,147,West,34
